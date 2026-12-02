@@ -1,0 +1,160 @@
+
+/* =================================
+   STYLE SMART VOUCHER
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff, #bfdbfe);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #1e293b;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(30, 64, 175, 0.2);
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #dbeafe;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card h2,
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+/* BARIS STRUK */
+.baris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.baris span:last-child,
+.baris strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* PEMISAH */
+.pemisah {
+    margin-top: 12px;
+    border-top: 2px dashed #93c5fd;
+    padding-top: 18px;
+}
+
+/* TOTAL PEMBAYARAN */
+.total {
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 16px 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* KEMBALIAN */
+.kembalian {
+    color: #15803d;
+    font-weight: bold;
+    background: #f0fdf4;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* DEBUGGING */
+.debug {
+    background: #f8fafc;
+    border-left: 5px solid #2563eb;
+}
+
+.debug h3 {
+    font-size: 18px;
+}
+
+.debug p {
+    margin: 12px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.debug code {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .header {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .baris {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .total {
+        font-size: 15px;
+    }
+}
+
+

@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LKPD SMART VOUCHER</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f7;
+    color: #26374a;
+    padding: 20px;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+header {
+    background: #183b5b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+}
+h2 {color: #183b5b; border-bottom: 2px solid #dce7f0; padding-bottom: 8px;}
+h3 {color: #28749a;}
+p {line-height: 1.6;}
+table {width: 100%; border-collapse: collapse; margin: 15px 0;}
+th, td {border: 1px solid #ccc; padding: 10px; text-align: left;}
+th {background: #dceaf3;}
+.soal {
+    background: #f1f6fa;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+.jawaban {
+    background: #e2f0e9;
+    padding: 10px;
+    border-radius: 7px;
+}
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 90%;
+}
+button {
+    background: #183b5b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+@media print {
+    body {background: white;}
+    button {display:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header>
+<h3 style="color:white">LEMBAR KERJA PESERTA DIDIK</h3>
+<h1>PROYEK JAVASCRIPT</h1>
+<h2 style="color:white;border:none">SMART VOUCHER</h2>
+<p>Membangun Sistem Kasir Mini ISP Sekolah</p>
+</header>
+
+<h2>Identitas Siswa</h2>
+<p>Nama: Naila Putri Tasgar</p>
+<p>Kelas: X PPLG 1</p>
+<p>Absen: 21</p>
+
+<h2>1. Gambaran Proyek</h2>
+<p>Kamu berperan sebagai junior programmer di Teaching Factory (TeFa) bidang TKJ. Unit Mini ISP sekolah menjual voucher internet kepada warga sekolah. Petugas masih menghitung subtotal, diskon, biaya administrasi, total pembayaran, dan uang kembalian secara manual.</p>
+<p>Tugasmu adalah membuat prototipe aplikasi menggunakan HTML, CSS, dan JavaScript.</p>
+
+<h2>2. Tujuan Pembelajaran</h2>
+<ul>
+<li>Memahami JavaScript internal dan eksternal.</li>
+<li>Mengenal variabel dan tipe data.</li>
+<li>Memahami input dan output.</li>
+<li>Menggunakan console.log() dan typeof.</li>
+<li>Memahami manipulasi string.</li>
+<li>Menggunakan operator aritmatika.</li>
+</ul>
+
+<h2>3. Data Produk Voucher</h2>
+<table>
+<tr><th>Jenis Voucher</th><th>Harga</th></tr>
+<tr><td>Voucher 1 Jam</td><td>Rp2.000</td></tr>
+<tr><td>Voucher 3 Jam</td><td>Rp5.000</td></tr>
+<tr><td>Voucher 1 Hari</td><td>Rp10.000</td></tr>
+<tr><td>Voucher 7 Hari</td><td>Rp25.000</td></tr>
+<tr><td>Voucher 30 Hari</td><td>Rp75.000</td></tr>
+</table>
+
+<h2>4. Ketentuan Perhitungan</h2>
+<table>
+<tr><th>Komponen</th><th>Rumus</th></tr>
+<tr><td>Subtotal</td><td>Harga × Jumlah</td></tr>
+<tr><td>Diskon</td><td>5% × Subtotal</td></tr>
+<tr><td>Biaya administrasi</td><td>Rp1.000</td></tr>
+<tr><td>Total pembayaran</td><td>Subtotal - Diskon + Administrasi</td></tr>
+<tr><td>Uang kembalian</td><td>Pembayaran - Total</td></tr>
+</table>
+
+<h2>5. Fitur Wajib Aplikasi</h2>
+<h3>A. Identitas Transaksi</h3>
+<p>Menyimpan nama pelanggan, kelas pelanggan, dan kode transaksi.</p>
+<h3>B. Manipulasi String</h3>
+<ul>
+<li>toUpperCase() untuk huruf kapital.</li>
+<li>toLowerCase() untuk huruf kecil.</li>
+<li>trim() untuk menghapus spasi.</li>
+<li>length untuk menghitung karakter.</li>
+<li>Penggabungan string untuk membuat kode transaksi.</li>
+</ul>
+<h3>C. Perhitungan Transaksi</h3>
+<p>Menggunakan operator +, -, *, dan /.</p>
+<h3>D. Output Transaksi</h3>
+<p>Menggunakan console.log(), alert(), atau elemen HTML.</p>
+
+<h2>6. Tantangan Teknis</h2>
+<table>
+<tr><th>No</th><th>Tantangan</th><th>Kompetensi</th></tr>
+<tr><td>1</td><td>Mengubah nama menjadi huruf kapital</td><td>String</td></tr>
+<tr><td>2</td><td>Membersihkan spasi nama</td><td>trim()</td></tr>
+<tr><td>3</td><td>Menghitung karakter nama</td><td>length</td></tr>
+<tr><td>4</td><td>Membuat kode transaksi</td><td>Concatenation</td></tr>
+<tr><td>5</td><td>Menghitung subtotal</td><td>Perkalian</td></tr>
+<tr><td>6</td><td>Menghitung diskon 5%</td><td>Aritmatika</td></tr>
+<tr><td>7</td><td>Menghitung total pembayaran</td><td>Aritmatika</td></tr>
+<tr><td>8</td><td>Menghitung uang kembalian</td><td>Pengurangan</td></tr>
+<tr><td>9</td><td>Menampilkan tipe data</td><td>typeof</td></tr>
+<tr><td>10</td><td>Menampilkan laporan transaksi</td><td>Output</td></tr>
+</table>
+
+<h2>7. Skenario Pengujian</h2>
+<table>
+<tr><th>Kasus</th><th>Harga</th><th>Jumlah</th><th>Pembayaran</th></tr>
+<tr><td>A</td><td>2.000</td><td>5</td><td>20.000</td></tr>
+<tr><td>B</td><td>10.000</td><td>3</td><td>50.000</td></tr>
+<tr><td>C</td><td>25.000</td><td>2</td><td>60.000</td></tr>
+<tr><td>D</td><td>75.000</td><td>1</td><td>100.000</td></tr>
+</table>
+
+<h3>Hasil Pengujian</h3>
+<table>
+<tr><th>Kasus</th><th>Subtotal</th><th>Diskon</th><th>Total</th><th>Kembalian</th></tr>
+<tr><td>A</td><td>10.000</td><td>500</td><td>10.500</td><td>9.500</td></tr>
+<tr><td>B</td><td>30.000</td><td>1.500</td><td>29.500</td><td>20.500</td></tr>
+<tr><td>C</td><td>50.000</td><td>2.500</td><td>48.500</td><td>11.500</td></tr>
+<tr><td>D</td><td>75.000</td><td>3.750</td><td>72.250</td><td>27.750</td></tr>
+</table>
+    
+    <img src="Tugas DDPPLG/ kasus A.jpg" Width=100℅
+
+<h2>8. Pertanyaan Refleksi dan Jawaban</h2>
+
+<div class="soal">
+<b>1. Mengapa harga voucher sebaiknya menggunakan tipe data number, bukan string?</b>
+<div class="jawaban">Jawaban: Karena harga voucher digunakan untuk perhitungan matematika seperti perkalian dan penjumlahan.</div>
+</div>
+
+<div class="soal">
+<b>2. Apa perbedaan let, const, dan var?</b>
+<div class="jawaban">Jawaban: Let digunakan untuk variabel yang nilainya bisa diubah, const untuk nilai tetap, sedangkan var merupakan cara lama untuk membuat variabel.</div>
+</div>
+
+<div class="soal">
+<b>3. Apa yang terjadi jika hasil prompt() langsung dikalikan tanpa konversi tipe data?</b>
+<div class="jawaban">Jawaban: JavaScript akan mengubah teks angka menjadi number saat operasi perkalian, tetapi konversi tetap sebaiknya dilakukan agar lebih jelas.</div>
+</div>
+
+<div class="soal">
+<b>4. Mengapa trim() berguna untuk mengolah nama pelanggan?</b>
+<div class="jawaban">Jawaban: Untuk menghapus spasi di awal dan akhir nama agar hasilnya lebih rapi.</div>
+</div>
+
+<div class="soal">
+<b>5. Apa perbedaan toUpperCase() dan toLowerCase()?</b>
+<div class="jawaban">Jawaban: toUpperCase() mengubah huruf menjadi kapital, sedangkan toLowerCase() mengubah huruf menjadi kecil.</div>
+</div>
+
+<div class="soal">
+<b>6. Bagaimana menghitung diskon 5% menggunakan JavaScript?</b>
+<div class="jawaban">Jawaban: Dengan rumus subtotal dikalikan 5 kemudian dibagi 100.</div>
+</div>
+
+<div class="soal">
+<b>7. Apa perbedaan operator + untuk string dan number?</b>
+<div class="jawaban">Jawaban: Pada string, tanda + digunakan untuk menggabungkan teks. Pada number, tanda + digunakan untuk menjumlahkan angka.</div>
+</div>
+
+<div class="soal">
+<b>8. Mengapa kode JavaScript sebaiknya dipisahkan ke file eksternal?</b>
+<div class="jawaban">Jawaban: Agar kode lebih rapi, mudah dibaca, dan mudah diperbaiki.</div>
+</div>
+
+<div class="soal">
+<b>9. Apa fungsi console.log() dalam proses debugging?</b>
+<div class="jawaban">Jawaban: Untuk menampilkan nilai atau hasil program di console sehingga kita bisa memeriksa kesalahan.</div>
+</div>
+
+<div class="soal">
+<b>10. Jika jumlah voucher berubah dari 3 menjadi 10, bagian mana yang harus berubah?</b>
+<div class="jawaban">Jawaban: Bagian variabel jumlah voucher yang digunakan untuk menghitung subtotal dan total pembayaran.</div>
+</div>
+
+<h2>9. Checklist Pengumpulan</h2>
+<div>
+<p>☐ Folder proyek smart-voucher</p>
+<p>☐ File index.html, style.css, dan script.js</p>
+<p>☐ Screenshot tampilan aplikasi</p>
+<p>☐ Screenshot hasil perhitungan console</p>
+<p>☐ Screenshot empat skenario pengujian</p>
+<p>☐ Penjelasan minimal lima bagian kode penting</p>
+</div>
+
+<h2>10. Kesimpulan</h2>
+<p>Melalui proyek ini, kita dapat memahami dasar JavaScript, penggunaan variabel, tipe data, manipulasi string, dan operasi aritmatika. Kita juga belajar membuat perhitungan transaksi secara otomatis dengan hasil yang tepat.</p>
+
+<center>
+<button onclick="window.print()">CETAK / SIMPAN PDF</button>
+</center>
+
+<footer>
+<p>LKPD PROYEK JAVASCRIPT</p>
+<p>SMART VOUCHER - MINI ISP SEKOLAH</p>
+</footer>
+
+</div>
+</body>
+</html>
